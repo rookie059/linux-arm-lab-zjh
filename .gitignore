@@ -1,0 +1,14 @@
+*.o
+*.ko
+*.mod
+*.cmd
+*.tmp
+*.log
+*.tar
+*.tar.gz
+*.img
+*.iso
+build/
+out/
+.cache/
+.env
